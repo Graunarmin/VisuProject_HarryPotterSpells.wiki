@@ -4,7 +4,7 @@ Welcome to the VisuProject_HarryPotterSpells wiki!
 
 - Eine Visuialisierung aller Zaubersprücke, die in den Harry Potter Büchern vorkommen
     - Zeitstrahl mäßig?
-    - links alle Sprüche untereinander und oben die Bücher nebeneinander?
+    - links alle Sprüche untereinander und oben die Bücher nebeneinander? (-> https://public.tableau.com/profile/skybjohnson#!/vizhome/TheSpellsofHarryPotter/HarryPotterSpells)
     - Oder/Und nach Häufigkeiten (insgesamt/pro Buch), dann als Barchart? (-> kleine Zauberstäbe?)
 
 - Man kann filtern nach Typ (charm, curse o.ä.), Kategorie (Haushalt, Verteidigung u.ä.), Gefährlichkeit, unverzeihlichen Flüchen, 
