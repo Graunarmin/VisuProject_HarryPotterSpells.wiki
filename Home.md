@@ -6,6 +6,7 @@ Welcome to the VisuProject_HarryPotterSpells wiki!
     - Zeitstrahl mäßig?
     - links alle Sprüche untereinander und oben die Bücher nebeneinander? (-> https://public.tableau.com/profile/skybjohnson#!/vizhome/TheSpellsofHarryPotter/HarryPotterSpells)
     - Oder/Und nach Häufigkeiten (insgesamt/pro Buch), dann als Barchart? (-> kleine Zauberstäbe?)
+    - Oder alle Zaubersprüche in einer Liste und dann als Barchart die Häufigkeiten insgesamt, dabei geben die Farben zuerst das Buch des 1. Vorkommens an, nach Filter auch Gefährlichkeit. Ist ein Buch selektiert, geben die Bars die Häufigkeiten in diesem Buch an
 
 - Man kann filtern nach Typ (charm, curse o.ä.), Kategorie (Haushalt, Verteidigung u.ä.), Gefährlichkeit, unverzeihlichen Flüchen, 
 
