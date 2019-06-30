@@ -1,1 +1,20 @@
 Welcome to the VisuProject_HarryPotterSpells wiki!
+
+## First Draft
+
+- Eine Visuialisierung aller Zaubersprücke, die in den Harry Potter Büchern vorkommen
+    - Zeitstrahl mäßig?
+    - links alle Sprüche untereinander und oben die Bücher nebeneinander?
+    - Oder/Und nach Häufigkeiten (insgesamt/pro Buch), dann als Barchart? (-> kleine Zauberstäbe?)
+
+- Man kann filtern nach Typ (charm, curse o.ä.), Kategorie (Haushalt, Verteidigung u.ä.), Gefährlichkeit, unverzeihlichen Flüchen, 
+
+- eine Wordcloud oder eine alphabetische Liste könnte Tags anzeigen wie "öffnen" "schweben lassen" usw? Oder gehört das eher zu Kategorien?
+
+- Klick auf einen Spruck zeigt [als Ladeicon die Bewegung, die man dafür machen muss, falls bekannt?] Infokasten mit der Beschreibung/dem Effekt und allen seinen Tags (Typ, Kategorie, Gefährlichkeit usw.), (sowie den jeweiligen Link zu der Spruchseite auf Pottermore?)
+    - diese Kategorien wiederum sind klickbar zum filtern
+    - man könnte einen kleinen Infotext für jede Tagkategorie machen, die immer oben angezeigt wird, wenn sie ausgewählt wurde
+
+- Nur die Bücher sind "bleibende" Kategorien, man kann also z.B. "Buch 3" und "Verteidigung" auswählen, aber nicht "Verteidigung" und "sehr gefährlich" (macht das Sinn?)
+
+
