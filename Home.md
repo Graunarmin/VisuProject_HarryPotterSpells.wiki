@@ -8,7 +8,9 @@ Welcome to the VisuProject_HarryPotterSpells wiki!
     - Oder/Und nach Häufigkeiten (insgesamt/pro Buch), dann als Barchart? (-> kleine Zauberstäbe?)
     - Oder alle Zaubersprüche in einer Liste und dann als Barchart die Häufigkeiten insgesamt, dabei geben die Farben zuerst das Buch des 1. Vorkommens an, nach Filter auch Gefährlichkeit. Ist ein Buch selektiert, geben die Bars die Häufigkeiten in diesem Buch an
 
-- Man kann filtern nach Typ (charm, curse o.ä.), Kategorie (Haushalt, Verteidigung u.ä.), Gefährlichkeit, unverzeihlichen Flüchen, 
+- Man kann filtern nach Typ (charm, curse o.ä.), Kategorie (Haushalt, Verteidigung u.ä.), Gefährlichkeit, unverzeihlichen Flüchen, ...
+
+- In welchem Buch kommen die Sprüche vor (ein Tag pro Buch) und wie Häufig? -> Häufigkeiten zählen!
 
 - eine Wordcloud oder eine alphabetische Liste könnte Tags anzeigen wie "öffnen" "schweben lassen" usw? Oder gehört das eher zu Kategorien?
 
