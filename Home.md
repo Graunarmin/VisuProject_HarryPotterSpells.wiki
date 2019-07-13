@@ -8,12 +8,15 @@ Welcome to the VisuProject_HarryPotterSpells wiki!
     - [Parallele Koordinaten](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/wiki/Parallel-Coordinates)
    
 
-- Man kann filtern nach Typ (charm, curse o.ä.), unverzeihlichen Flüchen, Kategorie (Fight, Tools, Healing, Mind[Legilimens, Obliviate u.Ä]  oder Buch
+- Man kann filtern nach 
+    - Typ (charm, curse o.ä.) 
+    - unverzeihlichen Flüchen 
+    - Kategorie (Fight, Tools, Healing, Mind[Legilimens, Obliviate u.Ä]  
+    - Gefährlichkeit ( Skala von 1-4? [ungefährlich, schädlich/schmerzhaft, schwerwiegend, tödlich])
+    - Buch
 
 - Klick auf einen Spruch zeigt [als Ladeicon die Bewegung, die man dafür machen muss, falls bekannt?] Infokasten mit der Beschreibung/dem Effekt und allen seinen Tags (Typ, Effect usw.), (sowie den jeweiligen Link zu der Spruchseite auf Pottermore?)
     - diese Kategorien wiederum sind klickbar zum filtern
     - man könnte einen kleinen Infotext für jede Tagkategorie machen, die immer oben angezeigt wird, wenn sie ausgewählt wurde
 
-- Die Bücher sind "bleibende" Kategorien, man kann also z.B. "Buch 3" und "Charm" auswählen
-
-- Gefährlichkeit auf einer Skala von 1-4? (ungefährlich, schädlich/schmerzhaft, schwerwiegend, tödlich)
+- Nur die Bücher sind "bleibende" Kategorien, man kann also z.B. "Buch 3" und "Charm" auswählen, aber nicht "Charm" und "Tools"
