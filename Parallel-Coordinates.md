@@ -6,4 +6,6 @@
 
 - Punkte/Symbole sind klick-/hoverbar, zeigen Textausschnitte und Häufigkeit des Vorkommens an sowie Infokasten mit Effect und Type
 
-- Links: [D3 Beispiel](https://bl.ocks.org/jasondavies/1341281), [D3 Beschreibung](https://www.d3-graph-gallery.com/parallel)
+- Links: 
+    - [D3 Beispiel](https://bl.ocks.org/jasondavies/1341281) 
+    - [D3 Beschreibung](https://www.d3-graph-gallery.com/parallel)
