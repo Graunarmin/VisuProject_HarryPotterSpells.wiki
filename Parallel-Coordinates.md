@@ -5,3 +5,5 @@
 - Vorne kann man den Spruch anklicken, der (Path oder Punkt) wird dann gehighlighted. Man kann auch in der Visu auf Pfade oder Punkte klicken, dann wird auch der Spruch links gehighlighted 
 
 - Punkte/Symbole sind klick-/hoverbar, zeigen Textausschnitte und Häufigkeit des Vorkommens an sowie Infokasten mit Effect und Type
+
+- Links: [D3 Beispiel](https://bl.ocks.org/jasondavies/1341281)
