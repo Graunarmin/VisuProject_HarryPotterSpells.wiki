@@ -11,7 +11,7 @@ Welcome to the VisuProject_HarryPotterSpells wiki!
 - Man kann filtern nach 
     - Typ (charm, curse, spell, jinx) 
     - unverzeihlichen Flüchen 
-    - Kategorie (Fight, Tools, Healing, Mind[Legilimens, Obliviate u.Ä], Protection)  
+    - Kategorie (Fight, Tools, Healing, Mind[Legilimens, Obliviate u.Ä], Protection, Counter)  
     - Gefährlichkeit ( Skala von 0-3? [0 = no danger, 1 = harmful, 2 = severe, 3 = fatal/lethal])
     - Buch
 
