@@ -9,3 +9,6 @@
 - Links: 
     - [D3 Beispiel](https://bl.ocks.org/jasondavies/1341281) 
     - [D3 Beschreibung](https://www.d3-graph-gallery.com/parallel)
+
+- Skizze:
+     ![parallel coordinates 01](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Outlines/parallel-coordinates.jpg)
