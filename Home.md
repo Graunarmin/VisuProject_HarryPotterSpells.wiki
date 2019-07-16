@@ -12,7 +12,7 @@ Welcome to the VisuProject_HarryPotterSpells wiki!
     - Typ (charm, curse, spell, jinx) 
     - unverzeihlichen Flüchen 
     - Kategorie (Fight, Tools, Healing, Mind[Legilimens, Obliviate u.Ä], Protection, Counter)  
-    - Gefährlichkeit ( Skala von 0-3? [0 = no danger, 1 = harmful, 2 = severe, 3 = fatal/lethal])
+    - Gefährlichkeit (Skala von 0-3 [0 = no danger, 1 = harmful, 2 = severe, 3 = fatal/lethal])
     - Buch
 
 - Klick auf einen Spruch zeigt [als Ladeicon die Bewegung, die man dafür machen muss, falls bekannt?] Infokasten mit der Beschreibung/dem Effekt und allen seinen Tags (Typ, Effect usw.), (sowie den jeweiligen Link zu der Spruchseite auf Pottermore?)
