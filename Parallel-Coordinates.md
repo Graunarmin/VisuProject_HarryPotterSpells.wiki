@@ -11,4 +11,4 @@
     - [D3 Beschreibung](https://www.d3-graph-gallery.com/parallel)
 
 - Skizze:
-     ![parallel coordinates 01](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Outlines/parallel-coordinates.jpg)
+     ![parallel coordinates 01](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Outlines/parallel-coordinates_01.jpg)
