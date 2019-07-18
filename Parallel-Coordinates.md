@@ -6,6 +6,10 @@
 
 - Punkte/Symbole sind klick-/hoverbar, zeigen Textausschnitte und Häufigkeit des Vorkommens an sowie Infokasten mit Effect und Type
 
+- unterhalb der Bücher je ein Barchart nach unten, das die Gesamtanzahl der Zaubersprüche in diesem Buch angibt
+    - Klick auf Zauberspruch filtert auch das Barchart, so dass nur noch die jeweilige Häufigkeit des Spruches angezeigt wird (-> Barchart, um eine einheitliche Skalierung zu haben, da die Achsen je individuell skaliert sind, je nach min und max Wert des Buches)
+    - Sprüche in der Liste können aufgeklappt werden und dann werden die Infos da angezeigt (auch wenn im Chart ein Spruch ausgewählt wird)
+
 - Links: 
     - [D3 Beispiel](https://bl.ocks.org/jasondavies/1341281) 
     - [D3 Beschreibung](https://www.d3-graph-gallery.com/parallel)
