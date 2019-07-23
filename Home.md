@@ -2,14 +2,14 @@ Welcome to the VisuProject_HarryPotterSpells wiki!
 
 ## First Draft
 
-- Eine Visuialisierung aller Zaubersprücke, die in den Harry Potter Büchern vorkommen
+- Eine Visuialisierung aller Zaubersprüche, die in den Harry Potter Büchern vorkommen
     - Zeitstrahl mäßig?
     - [Matrix](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/wiki/Matrix)
     - [Parallele Koordinaten](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/wiki/Parallel-Coordinates)
    
 
 - Man kann filtern nach 
-    - Typ (charm, curse, spell, jinx) 
+    - Typ (charm, curse, spell) 
     - unverzeihlichen Flüchen 
     - Kategorie (Fight, Tools, Healing, Mind[Legilimens, Obliviate u.Ä], Protection, Counter)  
     - Gefährlichkeit (Skala von 0-3 [0 = no danger, 1 = harmful, 2 = severe, 3 = fatal/lethal])
