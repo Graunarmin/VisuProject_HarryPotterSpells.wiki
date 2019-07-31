@@ -4,7 +4,7 @@
 - ggf. ein Kreis für alle Zaubersprüche zusammen (als wäre "overall" ein Buch)?
 
 - Datensatz muss neu erstellt werden!
-    - muss Hierarchisch aufgebaut sein, Bsp. im [Playground Ordner](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/tree/master/Visu/Playground)
+    - muss hierarchisch aufgebaut sein, Bsp. im [Playground Ordner](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/tree/master/Visu/Playground)
 
 
 - Beispiele: 
