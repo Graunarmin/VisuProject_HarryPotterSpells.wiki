@@ -2,7 +2,9 @@ Welcome to the VisuProject_HarryPotterSpells wiki!
 
 ## First Draft
 
-- Eine Visuialisierung aller Zaubersprüche, die in den Harry Potter Büchern vorkommen
+Eine Visuialisierung aller Zaubersprüche, die in den Harry Potter Büchern vorkommen
+
+- Ideen:
     - Zeitstrahl mäßig?
     - [Matrix](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/wiki/Matrix)
     - [[Parallele Koordinaten](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/wiki/Parallel-Coordinates)]
