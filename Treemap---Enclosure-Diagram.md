@@ -9,7 +9,7 @@
 
 - Beispiele: 
     - [Simple Circle Pack](https://bl.ocks.org/fdlk/076469462d00ba39960f854df9acda56)
-    - [Circle Packing (d3)](https://observablehq.com/@d3/circle-packing)
+    - [Circle Packing](https://observablehq.com/@d3/circle-packing)
     - [Zoomable Circle Packing](https://observablehq.com/@d3/zoomable-circle-packing)
     - [Zoomable Circle Packing 2](https://bl.ocks.org/fdlk/076469462d00ba39960f854df9acda56)
 
