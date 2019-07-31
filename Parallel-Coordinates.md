@@ -15,10 +15,10 @@
     - [D3 Beschreibung](https://www.d3-graph-gallery.com/parallel)
 
 - Skizze:
-     ![parallel coordinates - default](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Outlines/paraCoord_01.png)
+     ![parallel coordinates - default](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Images/paraCoord_01.png)
 
-    ![parallel coordinates - charms selected](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Outlines/paraCoord_02.png)
+    ![parallel coordinates - charms selected](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Images/paraCoord_02.png)
 
-    ![parallel coordinates - accio selected](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Outlines/paraCoord_03.png)
+    ![parallel coordinates - accio selected](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Images/paraCoord_03.png)
 
-    ![parallel coordinates - tags](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Outlines/tags.png)
+    ![parallel coordinates - tags](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Images/tags.png)
