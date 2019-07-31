@@ -6,6 +6,7 @@ Welcome to the VisuProject_HarryPotterSpells wiki!
     - Zeitstrahl mäßig?
     - [Matrix](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/wiki/Matrix)
     - [Parallele Koordinaten](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/wiki/Parallel-Coordinates)
+    - [Treemap - Enclosure Diagram](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/wiki/Treemap---Enclosure-Diagram)
    
 
 - Man kann filtern nach 
