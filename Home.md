@@ -5,6 +5,7 @@ Welcome to the VisuProject_HarryPotterSpells wiki!
 Eine Visuialisierung aller Zaubersprüche, die in den Harry Potter Büchern vorkommen
 
 - Ideen:
+    - [Arc Diagram](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/wiki/Arc-Diagram)
     - Zeitstrahl mäßig?
     - [Matrix](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/wiki/Matrix)
     - [[Parallele Koordinaten](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/wiki/Parallel-Coordinates)]
