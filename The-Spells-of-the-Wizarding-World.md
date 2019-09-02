@@ -34,6 +34,13 @@ After several experiments with other forms, we decided on using an [arc diagram]
 - which spells are common and which are not
 - links between the same spell used in different books
 
+![Visu-Default](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Presentation/Screenshots/Visu_Default.png)
+
+##### The Spell-List
+- Contains all the spells from the books, sorted alphabetically
+- The headline shows, on which filter level you are at the moment (which book and/or type is selected or if you are at the default list with "All Spells")
+- Reveals further details on each spell (on selecting a spell)
+
 ##### The Timeline
 - Goes from the first to the seventh book 
 - Shows all used spells per book
@@ -45,5 +52,20 @@ After several experiments with other forms, we decided on using an [arc diagram]
   - Orange = Curse
   - Red    = Unforgivable Curse
 - If a spell occurs in more than one book, there are connections between all the occurances
+
+##### The Legend
+- Shows the four different types of spells: Charms, Spells, Curses and Unforgivable Curses
+- Here you can filter for a spell-type
+
+##### The Books
+- Show all 7 Books (1 = Philosopher's Stone, 2 = Chamber of Secrets, 3 = Prizoner of Azkaban, 4 = Goblet of Fire, 5 = Order of the Phoenix, 6 = Half-Blood Prince, 7 = Deathly Hallows)
+- Not aligned with the timeline of spells
+  - too cramped and confusing, as the first books contain too few and the last ones too many spells to find a good scale
+  - would interfere with the interactions
+
+# The Interactions
+
+
+
 
 
