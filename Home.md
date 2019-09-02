@@ -123,7 +123,7 @@ The basic interactions all work the same:
 
 There are also more complex interactions where a filter can be applied over a current filter 	
 
-### Combinations: 
+### Combinations 
 
 - Clicked legend: 
   - select spell of selected spell type
