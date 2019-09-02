@@ -45,7 +45,7 @@ After several experiments with other forms, we decided on using an [arc diagram]
 
 ![Visu-Default](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Presentation/Screenshots/Visu_Default.png)
 
-### Spell-List
+### List
 - Contains all the spells from the books, sorted alphabetically
 - The headline shows, on which filter level you are at the moment (which book and/or type is selected or if you are at the default list with "All Spells")
 - Reveals further details on each spell (on selecting a spell)
@@ -129,12 +129,13 @@ There are also more complex interactions where a filter can be applied over a cu
 
 ### Combinations 
 
-**- Clicked legend:**
+**Clicked legend:**
   - select spell of selected spell type
   - select book to further filter
     - select spell of selected spell type and book
 
-**- Clicked book:**
+
+**Clicked book:**
   - select spell of selected book
   - select spell type in legend to further filter
     - select spell of selected book and spell type
