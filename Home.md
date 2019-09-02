@@ -1,4 +1,6 @@
-# First Steps
+# The Spells of the Wizarding Word
+
+## First Steps
 
 ### Idea 
 ##### Using the spells of the Harry Potter Books 
@@ -25,7 +27,7 @@ There was no useful dataset, so we created one ourselves:
 [comment]: <> (--------------------------------------------------------)
 
 
-# Layout of the Visualization
+## Layout of the Visualization
 
 After several experiments with other forms, we decided on using an [arc diagram](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/wiki/Arc-Diagram), because it can depict
 - the temporal development of the use of all spells
@@ -62,13 +64,23 @@ After several experiments with other forms, we decided on using an [arc diagram]
   - too cramped and confusing, as the first books contain too few and the last ones too many spells to find a good scale
   - would interfere with the interactions
 
-# Interactions
+## Interactions
 
 The basic interactions all work the same:
 - You can hover above an element and get further information through a tooltip
 - You can click on an element to select and highlight it 
 - You can click on the same element again to deselect it or click on an other element to further filter the visualization
 - Clicking on one element always has an effect on the other components, they adapt to show more specific information
+
+### List
+##### Hovering over an entry:
+- Spell name gets highlighted in color of corresponding spell type
+##### Clicking on an entry:
+- **List:** Info-box of the spell opens, all other entries disappear 
+- **Timeline:** every appearance of the spell (the circles) and the paths are highlighted in the colour their spell type
+- **Legend:** corresponding spell type is highlighted, others are greyed out
+- **Books:** the books in which the spell appears are highlighted, the others are greyed out		
+- **Deselect:** to deselect click on selected spell, either in list (entry) or diagram (circle)
 
 ### Timeline
 ##### Hovering over a circle
@@ -83,15 +95,6 @@ The basic interactions all work the same:
 - **Books:** the books in which the spell appears are highlighted, the others are greyed out 
 - **Deselect:** to deselect click on selected spell, either in list (entry) or diagram (circle)
 
-### List
-##### Hovering over an entry:
-- Spell name gets highlighted in color of corresponding spell type
-##### Clicking on an entry:
-- **List:** Info-box of the spell opens, all other entries disappear 
-- **Timeline:** every appearance of the spell (the circles) and the paths are highlighted in the colour their spell type
-- **Legend:** corresponding spell type is highlighted, others are greyed out
-- **Books:** the books in which the spell appears are highlighted, the others are greyed out		
-- **Deselect:** to deselect click on selected spell, either in list (entry) or diagram (circle)
 
 ### Legend
 ##### Hovering over a rectangle:
