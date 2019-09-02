@@ -2,7 +2,9 @@
 
 Find the Visualization here: [The Spells of the Wizarding World](https://webuser.uni-weimar.de/~hete0356/Visu_Project/spellvisu.html)
 
-And here our [Website](https://graunarmin.github.io/VisuProject_HarryPotterSpells/)
+Here our [Website](https://graunarmin.github.io/VisuProject_HarryPotterSpells/)
+
+And a [Presentation](https://docs.google.com/presentation/d/1IrIcHmAinZF8P3iEtXVdPmdq7odHMSHP7JI9cYnrQXM/edit?usp=sharing) of the Project
 
 ***
 
@@ -127,11 +129,11 @@ There are also more complex interactions where a filter can be applied over a cu
 
 ### Combinations 
 
-- Clicked legend: 
+**Clicked legend:**
   - select spell of selected spell type
   - select book to further filter
     - select spell of selected spell type and book
-- Clicked book:
+**Clicked book:**
   - select spell of selected book
   - select spell type in legend to further filter
     - select spell of selected book and spell type
