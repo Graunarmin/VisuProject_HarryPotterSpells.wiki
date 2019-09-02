@@ -129,11 +129,12 @@ There are also more complex interactions where a filter can be applied over a cu
 
 ### Combinations 
 
-**Clicked legend:**
+**- Clicked legend:**
   - select spell of selected spell type
   - select book to further filter
     - select spell of selected spell type and book
-**Clicked book:**
+
+**- Clicked book:**
   - select spell of selected book
   - select spell type in legend to further filter
     - select spell of selected book and spell type
