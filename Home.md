@@ -1,8 +1,8 @@
 # The Spells of the Wizarding Word
 
-## First Steps
-
 ***
+
+## First Steps
 
 ### Idea 
 ##### Using the spells of the Harry Potter Books 
