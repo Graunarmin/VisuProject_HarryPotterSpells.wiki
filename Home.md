@@ -1,5 +1,7 @@
 # The Spells of the Wizarding Word
 
+Find the Visualization here: [The Spells of the Wizarding World](url)
+
 ***
 
 ## First Steps
