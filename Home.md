@@ -2,6 +2,8 @@
 
 ## First Steps
 
+***
+
 ### Idea 
 ##### Using the spells of the Harry Potter Books 
 A Visu on when each spell got introduced for the first time, how often they were used in which year, and additional information on what they do and how dangerous they are
