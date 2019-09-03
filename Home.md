@@ -4,7 +4,7 @@ Find the Visualization here: [The Spells of the Wizarding World](https://webuser
 
 Here our [Website](https://graunarmin.github.io/VisuProject_HarryPotterSpells/)
 
-And a [Presentation](https://docs.google.com/presentation/d/1IrIcHmAinZF8P3iEtXVdPmdq7odHMSHP7JI9cYnrQXM/edit?usp=sharing) of the Project
+And a [Presentation](https://github.com/Graunarmin/VisuProject_HarryPotterSpells/blob/master/Presentation/The-Spells-of-the-Wizarding-World.pdf) of the Project
 
 ***
 
